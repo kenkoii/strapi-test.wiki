@@ -32,6 +32,8 @@ There are two ways in running the app:
 * `strapi start` (via Strapi CLI)
 * `node server.js` (recommended as it does not require strapi cli)
 
+Running the app for the first time should open a page that takes you to the admin registration page, if this did not happen please continue to the next step.
+
 ## 5. Create an admin user
 
 Navigate to [http://localhost:1337/admin]( http://localhost:1337/admin)
