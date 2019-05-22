@@ -20,7 +20,7 @@ Go through the cli setup, I would advise selecting the following options for loc
 
 Provide other info being asked like host, port, username, pw and db name.
 
-This step takes a while to complete, so it's a good chance for you to grab a coffee or something ☕️
+This step takes a while to complete, so it's a good chance for you to grab some food or a cup of coffee  ☕️
 
 ## 4. Run the app
 
