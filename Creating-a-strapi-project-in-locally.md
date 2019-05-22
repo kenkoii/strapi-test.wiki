@@ -12,16 +12,30 @@ We will run into a problem in the next step if we don't have a database created 
 
 ## 3. Create a new project
 
-`strapi new cms`
+`strapi new <project-name>`
 
-Go through the cli setup, I would advise seleceting the following options for local development:
+Go through the cli setup, I would advise selecting the following options for local development:
 * Installation type = Custom
 * Main database = MySQL
 
-Provide other info being asked like host and port and db name.
+Provide other info being asked like host, port, username, pw and db name.
 
-## 4. Create an admin user
+This step takes a while to complete, so it's a good chance for you to grab a coffee or something ☕️
+
+## 4. Run the app
+
+Navigate to the created directory for your project, it should be in ./<project-name>
+
+`cd ./<project-name>`
+
+There are two ways in running the app:
+* `strapi start` (via Strapi CLI)
+* `node server.js` (recommended as it does not require strapi cli)
+
+## 5. Create an admin user
 
 Navigate to [http://localhost:1337/admin]( http://localhost:1337/admin)
 * Fill in the form.
 * Click **Ready to start**
+
+Enjoy playing around with strapi 🎉
